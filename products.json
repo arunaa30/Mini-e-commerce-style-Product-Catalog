@@ -1,0 +1,109 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop",
+    "price": 50000,
+    "category": "electronics",
+    "image": "images/laptop.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Smartphone",
+    "price": 20000,
+    "category": "electronics",
+    "image": "images/phone.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Headphones",
+    "price": 1500,
+    "category": "electronics",
+    "image": "images/headphone.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Smart Watch",
+    "price": 3000,
+    "category": "electronics",
+    "image": "images/watch.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Bluetooth Speaker",
+    "price": 2500,
+    "category": "electronics",
+    "image": "images/speaker.jpg"
+  },
+
+  {
+    "id": 6,
+    "name": "Men Shirt",
+    "price": 1200,
+    "category": "fashion",
+    "image": "images/shirt.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Jeans",
+    "price": 2000,
+    "category": "fashion",
+    "image": "images/jeans.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Shoes",
+    "price": 3000,
+    "category": "fashion",
+    "image": "images/shoes.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Jacket",
+    "price": 4000,
+    "category": "fashion",
+    "image": "images/jacket.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Sunglasses",
+    "price": 800,
+    "category": "fashion",
+    "image": "images/sunglasses.jpg"
+  },
+
+  {
+    "id": 11,
+    "name": "Rice Bag",
+    "price": 900,
+    "category": "grocery",
+    "image": "images/rice.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Cooking Oil",
+    "price": 1500,
+    "category": "grocery",
+    "image": "images/oil.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Milk Pack",
+    "price": 60,
+    "category": "grocery",
+    "image": "images/milk.jpg"
+  },
+  {
+    "id": 14,
+    "name": "Biscuits",
+    "price": 50,
+    "category": "grocery",
+    "image": "images/biscuits.jpg"
+  },
+  {
+    "id": 15,
+    "name": "Tea Powder",
+    "price": 300,
+    "category": "grocery",
+    "image": "images/tea.jpg"
+  }
+]

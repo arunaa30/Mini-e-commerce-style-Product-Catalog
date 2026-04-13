@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Catalog</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 🔷 HEADER -->
+<header>
+    <h1>🛒 Product Store</h1>
+
+    <!-- 🔍 SEARCH -->
+    <input type="text" id="search" placeholder="Search products...">
+
+    <!-- 📂 CATEGORY FILTER -->
+    <select id="category">
+        <option value="all">All Categories</option>
+        <option value="electronics">Electronics</option>
+        <option value="fashion">Fashion</option>
+        <option value="grocery">Grocery</option>
+    </select>
+
+    <!-- 🔽 SORT -->
+    <select id="sort">
+        <option value="">Sort By</option>
+        <option value="low">Price Low → High</option>
+        <option value="high">Price High → Low</option>
+    </select>
+
+    <!-- 🛒 CART LINK -->
+    <a href="cart.html" style="color:white; margin-left:10px;">Go to Cart 🛍️</a>
+</header>
+
+<!-- 🔥 PRODUCT LIST -->
+<div id="products"></div>
+
+<!-- 📄 PAGINATION -->
+<div id="pagination"></div>
+
+<!-- ⚙️ SCRIPT -->
+<script src="script.js"></script>
+
+</body>
+</html>
